@@ -66,5 +66,6 @@ Analiz Claude Code ile, Python (pandas) kullanılarak yapıldı: şube, ay, saat
 |---|---|
 | `Kafe Satışları Kısa Sunum.pdf` | 2 slaytlık sunum: grafikli 3 bulgu ve tek öneri |
 | `sunum-kaynak/` | Aynı sunumun kaynak dosyaları (slayt HTML'leri ve stil) |
+| `Kafe_Satis_Analizi.pptx` | 12 slaytlık ayrıntılı analiz sunumu: 5 bulgu, 3 öneri, varsayımlar |
 | `biz.pptx` | Ekibin hazırladığı sunum |
 | `gorsel/gorev-c.jpeg` | Tigon Project'in Görev C slaytı |
