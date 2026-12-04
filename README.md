@@ -57,14 +57,7 @@ DEÜ YBST'nin düzenlediği teknik gezide Tigon Project firması üç proje geli
 
 Analiz Claude Code ile, Python (pandas) kullanılarak yapıldı: şube, ay, saat, haftanın günü ve ürün kırılımlarında ciro ve satış adedi hesaplandı; bulgular bu sayılardan çıkarıldı. Sunum Claude'un slayt aracıyla hazırlanıp PDF olarak dışa aktarıldı.
 
-## Kullanılan promptlar
 
-1. Analiz:
-   > C. bu verisetini ve ilgili görseldeki istenilenleri karşılayacak şekilde inceler misin? Şıkan bulguları ve önerileri grup arkadaşlarım ile tartışacağım. en az 5 bulgu ve 3 öneride bulunmanı istiyorum. Görevin bir veri analisti olarak incelemeni isityorum
-2. Bulguları birleştirme ve öneriyi geliştirme:
-   > bu bulgulardan 1.bulgu hariç kalan buguları harmanlayarak 3 bulguda toplan. 3 öneriden En etkili olacak olan öneriyi geliştir ve grafikler içeren kısa bir özet sunum açıkla. Bu sunum işletme sahibine yapılacak olarak düşün. Bakan kişileirn bulguları net bir şekilde anlayabilmesine ve yorumlayabilmesini sağla. Ne yapılması gerektiğini öner.
-3. Kısa sunum:
-   > Basit 1-2 sayfalık grafik bulunan içerisinde 3 bulgunun ve bir önerinin yer aldığı sunum oluşturur musun?
 
 ## Dosyalar
 
