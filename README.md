@@ -2,6 +2,12 @@
 
 DEÜ YBST'nin düzenlediği teknik gezide Tigon Project firması üç proje geliştirme fikri sundu. Bu repo, aralarından seçtiğimiz **Proje C**'nin çalışmasını içeriyor: verilen satış veri setini analiz edip işletme sahibine bulgular ve öneri sunmak.
 
+## Ekip
+
+- Beren Arda Mavituna
+- Rahman Dündar
+- Baran Karasu
+
 ## Görev
 
 <img src="gorsel/gorev-c.jpeg" alt="Tigon Project sunumundaki Görev C slaytı: Veriden sunum" width="480">
