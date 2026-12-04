@@ -1,0 +1,61 @@
+:root{
+  --light:#F3F5F6; --panel:#E6EBEE; --ink:#231C18; --body:#4A4744; --muted:#6B6763;
+  --accent:#A84812; --bar-hot:#D9692A; --bar:#A7B3BF; --rule:#C9D1D7; --dark:#231C18; --on-dark:#F3F0EC; --accent-dark:#F0914E;
+}
+body{font-family:'Inter',Arial,sans-serif;color:var(--ink)}
+section{background:var(--light);color:var(--ink);padding:112px 128px 160px;display:flex;flex-direction:column;gap:40px;counter-increment:page;box-sizing:border-box}
+
+.head{display:flex;flex-direction:column;gap:14px}
+.eyebrow{font-size:24px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}
+.title{font-family:'Space Grotesk',Arial,sans-serif;font-size:56px;font-weight:700;line-height:1.1;color:var(--ink)}
+
+.foot{position:absolute;left:128px;bottom:64px;width:1664px;display:flex;justify-content:space-between}
+.foot-src{font-size:24px;color:var(--muted)}
+.foot-pg{font-size:24px;color:var(--muted)}
+.foot-pg::after{content:counter(page)}
+
+/* three finding cards */
+.cards{display:flex;gap:40px}
+.card{flex:1;background:var(--panel);padding:32px;display:flex;flex-direction:column;gap:20px}
+.card-top{display:flex;gap:16px;align-items:baseline}
+.card-n{font-family:'Space Grotesk',Arial,sans-serif;font-size:44px;font-weight:700;line-height:1;color:var(--accent)}
+.card-h{font-family:'Space Grotesk',Arial,sans-serif;font-size:32px;font-weight:700;line-height:1.2;color:var(--ink)}
+.card-t{font-size:26px;line-height:1.4;color:var(--body)}
+.chartbox{height:252px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
+
+/* vertical bars */
+.vbars{display:flex;align-items:flex-end;gap:10px;height:210px;border-bottom:3px solid var(--rule)}
+.vbars.tight{gap:4px}
+.vbar{flex:1;background:var(--bar)}
+.vbar.hot{background:var(--bar-hot)}
+.vlabels{display:flex;gap:10px}
+.vlabels.tight{gap:4px}
+.vlab{flex:1;font-size:24px;color:var(--muted);text-align:center;white-space:nowrap}
+
+/* horizontal bars */
+.hbars{display:flex;flex-direction:column;gap:18px}
+.hrow{display:flex;align-items:center;gap:12px}
+.hname{width:190px;font-size:24px;color:var(--ink)}
+.hbar{height:36px;background:var(--bar)}
+.hbar.hot{background:var(--bar-hot)}
+.hval{font-size:24px;font-weight:600;color:var(--ink);white-space:nowrap}
+.hbars.wide .hname{width:260px}
+.hbars.wide .hbar{height:48px}
+
+.big{font-family:'Space Grotesk',Arial,sans-serif;font-size:56px;font-weight:700;line-height:1;color:var(--accent)}
+
+/* recommendation slide */
+.row{display:flex;gap:72px;align-items:flex-start}
+.leftcol{flex:1;display:flex;flex-direction:column;gap:24px}
+.rightcol{flex:1.1;display:flex;flex-direction:column;gap:20px}
+.cap{font-size:24px;line-height:1.4;color:var(--muted)}
+.sub{font-size:28px;font-weight:600;color:var(--ink)}
+.step{display:flex;gap:20px;align-items:flex-start;padding:20px 24px;background:var(--panel)}
+.step-n{font-family:'Space Grotesk',Arial,sans-serif;font-size:40px;font-weight:700;line-height:1;color:var(--accent);width:32px}
+.step-t{flex:1;font-size:26px;line-height:1.4;color:var(--ink)}
+.test{background:var(--dark);padding:24px 28px;display:flex;flex-direction:column;gap:8px}
+.test-h{font-size:24px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent-dark)}
+.test-t{font-size:26px;line-height:1.4;color:var(--on-dark)}
+
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.card,.step,.hrow{animation:rise 500ms ease-out both;animation-delay:calc(var(--i,0) * 120ms)}
