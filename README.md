@@ -32,23 +32,24 @@ DEÜ YBST'nin düzenlediği teknik gezide Tigon Project firması üç proje geli
 
 ## Bulgular
 
-1. **Ciro 6 ayda ikiye katlandı ve büyümeyi müşteri sayısı getirdi.** Aylık ciro $81,7K'dan $166,5K'ya çıktı. Günlük satış satırı 559'dan 1.178'e yükselirken satır başına gelir $4,7'de sabit kaldı. Üç şube de aynı hızda büyüdü (+%102 ile +%105 arası).
-2. **Gün sabah kazanılıyor ve sabah büyümeye yetişemiyor.** Cironun %46'sı 07:00–11:00 arasında geliyor; hafta içi ile hafta sonu arasındaki fark yalnızca %1,2. Ocak'tan Haziran'a günlük ciro 08:00–09:59 arasında ×1,98, günün geri kalanında ×2,15 büyüdü. Sabah yükü öğleden sonranın Hell's Kitchen'da 3,6, Lower Manhattan'da 2,7, Astoria'da 2,3 katı.
-3. **Satışı üç içecek taşıyor, müşteri başına harcama büyümüyor.** Kahve, çay ve sıcak çikolata cironun %77'si. 80 ürünün 24'ü cironun yarısını getiriyor. Her 100 içeceğe yalnızca 18–22 unlu mamul satılıyor.
+1. **Üç şube başa baş gidiyor ve hepsi altı ayda günlük cirosunu ikiye katladı.** Altı aylık cirolar Hell's Kitchen'da $236,5K, Astoria'da $232,2K, Lower Manhattan'da $230,1K. Büyüme müşteriden geliyor: günlük sipariş 438'den 924'e çıktı, ortalama sipariş 6 ay boyunca yaklaşık $6'da kaldı.
+2. **Gün sabah kazanılıyor.** Cironun %46'sı 07:00–11:00 arasında geliyor. Hell's Kitchen'da sabah saatleri öğleden sonranın 3,5 katı yoğun, Astoria gün boyu daha dengeli.
+3. **Çoğunlukla içecek satılıyor ve müşterilerin dörtte üçü yanına bir şey almıyor.** Kahve, çay ve sıcak çikolata cironun %77'si. Siparişlerin %75'i tek ürün, yalnızca %19'unda fırın ürünü var. Fırın ürünü olan sipariş ortalama $8,78, olmayan $5,32.
 
-## Öneri: Sabah ekibini güçlendirin
+## Öneri: Her içeceğin yanına bir fırın ürünü
 
-1. 07:00–11:00 arasına her şubede +1 kişi; personeli sakin öğleden sonra saatlerinden ve Lower Manhattan'ın neredeyse boş akşamından (18:00 sonrası cironun %3,3'ü) kaydırın.
-2. Sabahları ikinci ödeme noktası ve önceden sipariş (QR veya telefon).
-3. Hızlı sabah kombosu: içecek + unlu mamul.
+1. Kasada tek soru: “Yanına kruvasan ister misiniz?” Lower Manhattan ekibinin alışkanlığını diğer şubelere öğretin.
+2. İçecek + fırın ürünü kombo menüsü; menü panosunda ve kasada görünür olsun.
 
-**Nasıl denenir:** 4 hafta yalnızca Hell's Kitchen'da uygulanır, diğer iki şube karşılaştırma grubu olur. Sabah saatlik satış ve bekleme süresi ölçülür.
+**Nasıl denenir:** Önce 4 hafta Hell's Kitchen'da uygulanır, sonuca göre üç şubeye yayılır. Her hafta fırın ürünü eklenme oranı, ortalama sipariş ve öğleden sonra cirosu ölçülür.
 
-**Beklenen etki:** Sabah, günün geri kalanı kadar büyüseydi ayda yaklaşık $3.400 ek ciro gelirdi. Bu bir üst sınır tahmini.
+**Beklenen etki:** Diğer şubeler Lower Manhattan seviyesine (%21,6) çıkarsa 6 ayda yaklaşık $10.000, üç şube de %25'e çıkarsa yaklaşık $24.000 ek ciro. Kaba bir tahmindir.
+
+Sabah saatlerine iş gücü desteği ve öğleden sonra satışlarını artırma önerilerini de değerlendirdik, ikinci planda bıraktık.
 
 ## Verinin sınırları
 
-- Her `transaction_id` tek bir ürün satırı; aynı fişteki ürünler birleştirilemiyor, gerçek sepet büyüklüğü ölçülemiyor.
+- Dosyada fiş numarası yok, her `transaction_id` tek bir ürün satırı. Aynı şubede aynı saniyede girilen satırları tek sipariş saydık; sipariş sayıları ve oranları bu yüzden tahmindir.
 - Maliyet, personel ve kira verisi yok; şubelerin kârlılığı karşılaştırılamıyor.
 - Veri yalnızca 6 ay; büyümenin ne kadarının mevsimsel olduğu ayrıştırılamıyor.
 - Her ayın 1–6. günlerinde sabah satış kaydı yok (Astoria bu günlerde 11:00'den önce hiç satış göstermiyor). Bunun gerçek bir çalışma düzeni mi yoksa kayıt eksiği mi olduğu işletmeyle doğrulanmalı.
@@ -63,8 +64,8 @@ Analiz Claude Code ile, Python (pandas) kullanılarak yapıldı: şube, ay, saat
 
 | Dosya | İçerik |
 |---|---|
-| `Kafe Satışları Kısa Sunum.pdf` | 2 slaytlık sunum: grafikli 3 bulgu ve tek öneri |
+| `Kafe Satışları Kısa Sunum.pdf` | 2 slaytlık kısa sunum: grafikli 3 bulgu ve sabah saatleri için öneri |
 | `sunum-kaynak/` | Aynı sunumun kaynak dosyaları (slayt HTML'leri ve stil) |
 | `Kafe_Satis_Analizi.pptx` | 12 slaytlık ayrıntılı analiz sunumu: 5 bulgu, 3 öneri, varsayımlar |
-| `biz.pptx` | Ekibin hazırladığı sunum |
+| `biz.pptx` | Ekibin son sunumu: 3 bulgu ve fırın ürünü önerisi |
 | `gorsel/gorev-c.jpeg` | Tigon Project'in Görev C slaytı |
